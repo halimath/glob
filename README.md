@@ -1,5 +1,7 @@
 # glob
 
+**THIS REPO HAS BEEN ARCHIVED. DEVELOPMENT CONTINUES ON https://codeberg.org/halimath/glob**
+
 Advanced filesystem glob for golang
 
 ![CI Status][ci-img-url] 
